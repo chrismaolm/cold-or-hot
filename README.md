@@ -6,7 +6,8 @@
 
 ## 界面预览
 
-![冷暖天气应用界面预览：冷暖百分比、天气详情、穿衣建议与桌面小组件](cold-or-hot-screenshots.png)
+<img width="2389" height="1263" alt="cold-or-hot-screenshots" src="https://github.com/user-attachments/assets/d7f75d53-1a40-4851-a4ab-c72a85da4e83" />
+
 
 ## 核心场景
 
