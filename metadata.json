@@ -1,0 +1,6 @@
+{
+  "name": "知冷知热",
+  "description": "基于中国天气网数据的苹果风格冷暖对比天气应用，支持按住拖动切换城市、个人体感设置与4x2双卡桌面插件",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

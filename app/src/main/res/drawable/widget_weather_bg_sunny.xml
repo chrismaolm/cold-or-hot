@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base smooth linear gradient blue (#1B68F0 -> #2678FF -> #4794FF) -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="28dp" />
+            <gradient
+                android:angle="315"
+                android:startColor="#1B68F0"
+                android:centerColor="#2678FF"
+                android:endColor="#4794FF"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Soft warm-yellow radial glow in top-right corner -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="28dp" />
+            <gradient
+                android:type="radial"
+                android:centerX="0.88"
+                android:centerY="0.14"
+                android:gradientRadius="150dp"
+                android:startColor="#48FFE082"
+                android:centerColor="#16FFD166"
+                android:endColor="#00FFD166" />
+        </shape>
+    </item>
+    <!-- Subtle inner highlight border -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="28dp" />
+            <solid android:color="@android:color/transparent" />
+            <stroke
+                android:width="0.75dp"
+                android:color="#3DFFFFFF" />
+        </shape>
+    </item>
+</layer-list>

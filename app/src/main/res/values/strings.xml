@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">知冷知热</string>
+    <string name="widget_description">4x2 双卡冷暖插件：左卡显示今日数据，右卡显示明日数据，左侧基础数据右侧大字报提示</string>
+    <string name="tab_weather">天气</string>
+    <string name="tab_profile">我的</string>
+    <string name="get_it_action">Get it!</string>
+</resources>
